@@ -1,0 +1,3 @@
+The library pako that we're using for compression and decompression is basically a 
+JavaScript implementation of the zlib library. The zlib library uses the DEFLATE 
+algorithm, which combines the LZ77 algorithm and Huffman coding.
